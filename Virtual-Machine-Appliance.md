@@ -12,4 +12,4 @@ The VTN login credentials on the appliance are:
 ### Outside Connections
 By default, the application and SSH server running on the appliance are only available through _localhost_.  If you change the networking on the appliance to allow outside connections, you should also change the default passwords, and configure and force TLS connections.  You must [contact](https://oadrservices.com/contact/?support_email%5Btopic%5D=VTN Support&support_email%5Bcontent%5D=I would like the SSH password) nebland for the ssh password.
 
-[[Download the appliance :arrow_forward:]|[Download the Appliance]]
+[[Download the appliance :arrow_forward:|Download the Appliance]]
