@@ -26,4 +26,4 @@ Login in with:
 * **user:** admin
 * **password:** testing
 
-[ :arrow_backward: Import the Appliance](Import the Appliance) | [ Networking and security :arrow_forward: ](Networking and Security)
+[[ :arrow_backward: Import the Appliance|Import the Appliance]] | [[ Networking and security :arrow_forward: |Networking and Security]]
