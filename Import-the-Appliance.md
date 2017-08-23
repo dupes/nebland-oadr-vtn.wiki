@@ -14,4 +14,4 @@ After importing the virtual machine, the virtual hard drive will expand to about
 1. Select the **Reinitialize MAC address of all network cards** checkbox.  Click **Import**.   The import will take a few minutes.    
 ![](https://github.com/dupes/nebland-oadr-vtn/blob/gh-pages/images/vb_reinit_mac.jpg)
 
-[ :arrow_backward: Install virtual machine software](Install Virtual Machine Software) | [Accessing the VTN :arrow_forward: ](Accessing the VTN)
+[[ :arrow_backward: Install virtual machine software|Install Virtual Machine Software]] | [[Accessing the VTN :arrow_forward: |Accessing the VTN]]
