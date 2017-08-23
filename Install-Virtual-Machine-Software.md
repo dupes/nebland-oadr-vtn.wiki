@@ -5,4 +5,4 @@ Running the appliance requires virtual machine software.  Both VMware &trade; an
 
 The remaining instructions assume VirtualBox is used, but they can still be used as a guide when using VMWare.
 
-[[ :arrow_backward: Download an appliance|Download an Appliance]] | [Import the Appliance :arrow_forward: ](Import the Appliance)
+[[ :arrow_backward: Download the appliance|Download the Appliance]] | [[Import the Appliance :arrow_forward: |Import the Appliance]]
