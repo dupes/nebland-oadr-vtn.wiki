@@ -22,23 +22,23 @@ So you changed your password and don't remember what it is?  The following instr
   It will take a minute or more for the console to start.  When the console is loaded, you'll get a jruby prompt.
 
 1.  query for the account that you want to change.  Here's how to query the admin account:
-  ```
-  account = Account.find_by_name('admin')
-  ```
+   ```
+   account = Account.find_by_name('admin')
+   ```
 
 1. Run the following commands to change the password:
-  ```
-  account.password = "newpassword"
-  account.password_confirmation = "newpassword"
-  account.save
-  ```
+   ```
+   account.password = "newpassword"
+   account.password_confirmation = "newpassword"
+   account.save
+   ```
 
 1. Exit from the console and exit to the original logged in user:
-  ```
-  exit
-  exit
-  ```
-9) Restart torquebox:
-  ```
-  sudo start torquebox
-  ```
+   ```
+   exit
+   exit
+   ```
+1. Restart torquebox:
+   ```
+   sudo start torquebox
+   ```
