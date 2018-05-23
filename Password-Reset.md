@@ -25,7 +25,6 @@ So you changed your password and don't remember what it is?  The following instr
    ```
    account = Account.find_by_name('admin')
    ```
-
 1. Run the following commands to change the password:
    ```
    account.password = "newpassword"
