@@ -24,7 +24,7 @@ So you changed your password and don't remember what it is?  The following instr
 1.  query for the account that you want to change.  Here's how to query the admin account:
    ```
    account = Account.find_by_name('admin')
-   ```
+   ``` 
 1. Run the following commands to change the password:
    ```
    account.password = "newpassword"
