@@ -2,22 +2,22 @@ So you changed your password and don't remember what it is?  The following instr
 
 1. ssh to the VM
 1. stop torquebox: 
-```
+   ```
    sudo stop torquebox
-```
+   ```
 1. switch to the torquebox user:
-```
-sudo su torquebox
-```
+   ```
+   sudo su torquebox
+   ```
 1. cd to the oadr directory: 
-  ```
-  cd /home/torquebox/oad
-  ```
+   ```
+   cd /home/torquebox/oad
+   ```
 
 1. run the rails console: 
-  ```
-  rails console
-  ```
+   ```
+   rails console
+   ```
 
   It will take a minute or more for the console to start.  When the console is loaded, you'll get a jruby prompt.
 
