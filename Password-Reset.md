@@ -31,7 +31,6 @@ So you changed your password and don't remember what it is?  The following instr
    account.password_confirmation = "newpassword"
    account.save
    ```
-
 1. Exit from the console and exit to the original logged in user:
    ```
    exit
