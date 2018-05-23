@@ -5,7 +5,6 @@ So you changed your password and don't remember what it is?  The following instr
   ```
   sudo stop torquebox
   ```
-
 1. switch to the torquebox user: 
   ```
   sudo su torquebox
