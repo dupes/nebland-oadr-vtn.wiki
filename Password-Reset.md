@@ -11,7 +11,7 @@
    ```
 1. cd to the oadr directory: 
    ```
-   cd /home/torquebox/oad
+   cd /home/torquebox/oadr
    ```
 
 1. run the rails console: 
