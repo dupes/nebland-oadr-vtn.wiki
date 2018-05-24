@@ -18,8 +18,7 @@ So you changed your password and don't remember what it is?  The following instr
    ```
    rails console
    ```
-
-  It will take a minute or more for the console to start.  When the console is loaded, you'll get a jruby prompt.
+It will take a minute or more for the console to start.  When the console is loaded, you'll get a jruby prompt.
 
 1. query for the account that you want to change.  Here's how to query the admin account:
    ```
