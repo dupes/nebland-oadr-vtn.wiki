@@ -1,4 +1,4 @@
-So you changed your password and don't remember what it is?  The following instructions walk you through resetting passwords using the rails console.
+   So you changed your password and don't remember what it is?  The following instructions walk you through resetting passwords using the rails console.
 
 1. ssh to the VM
 1. stop torquebox: 
