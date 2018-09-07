@@ -9,6 +9,14 @@
    ```
 1. Delete the application log files
    ```
-   rm /home/toruqebox/oadr/log/*
+   rm /home/torquebox/oadr/log/*
    ```
-1. restart the VM image
+1. exit back to the nebland user
+   ```
+   exit
+   ```
+1. restart torquebox
+   ```
+   sudo start torquebox
+   ```
+After deleting the log files, you can alternatively restart the VM image.
