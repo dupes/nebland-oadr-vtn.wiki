@@ -1,6 +1,6 @@
    So you changed your password and don't remember what it is?  The following instructions walk you through resetting passwords using the rails console.
 
-1. ssh to the VM
+1. ssh to the VM (https://github.com/dupes/nebland-oadr-vtn/wiki/Networking-and-Security)
 1. stop torquebox: 
    ```
    sudo stop torquebox
