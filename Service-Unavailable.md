@@ -1,3 +1,5 @@
+The application writes a large amount of log data and can run out of disk space quickly.  If the VTN suddenly stops responding or returns the service unavailable error, its likely out of disk space.  Follow the instructions below to clear the log files.
+
 1. ssh to the VM (https://github.com/dupes/nebland-oadr-vtn/wiki/Networking-and-Security)
 1. stop torquebox: 
    ```
