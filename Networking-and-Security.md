@@ -1,7 +1,8 @@
 ### Default Network Settings
 The default network configured on the appliance is a **NAT** network. Without getting into networking details, this type of network allows the appliance to connect to the outside while protecting the appliance from incoming connections.
 
-In order to access SSH and the application running on the virtual machine, port forwarding is used.  Connections to port 2222 on the _localhost_ are forwarded to port 22 to the appliance (for SSH) and port 8181 on the _localhost_ are forwarded to port 80 (for the application).  If these default ports don't work for your environment, you can [modify the ports](Modify Port Forward).
+In order to access SSH and the application running on the virtual machine, port forwarding is used.  Connections to port 2222 on the _localhost_ are forwarded to port 22 to the appliance (for SSH) and port 8181 on the _localhost_ are forwarded to port 80 (for the application).  If these default ports don't work for your environment, you can [modify the ports](Modify Port Forward).(modify the ports)[Modify Port Forward]
+
 
 ### SSH Access
 The SSH credentials are:
